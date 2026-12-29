@@ -10,3 +10,7 @@ Just an simple flowchart project about web hosting guide
 - Vite
 - Font-Awesome (FA)
 - Vercel (Serverless Cloud Hosting)
+
+## Contact
+
+[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
